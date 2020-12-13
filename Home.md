@@ -1,11 +1,17 @@
-Welcome to the DAO wiki!
+# Welcome to the DAO wiki!
 
-- Mission
-- Getting involved
-- Roadmap
- - Raise
- - Mission 0 - Liquidity Event / hatch
- - Mission 1 - Spinoff projects w/ Curve Bonds
-  - CoinVille - Itchiro games
-
-- Contract addresses
+- [**Mission**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Mission)  
+  Who Are We & What Are We Doing?   
+     
+  - Mission 0 - [Liquidity Event](https://enoki.finance) / hatch  
+  - Mission 1 - [Spinoff projects](https://enoki.finance) w/ Curve Bonds
+- [**Getting involved**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Getting-Involved)  
+ How Can You Help?
+- [**Roadmap**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Roadmap)  
+ Where Are We Headed?  
+- [**Raise**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Raise)  
+ The Origin 
+- [**CoinVille**](https://github.com/Enoki-DeFi-Club/DAO/wiki/CoinVille)   
+ Your Adventure Awaits
+- [**Contract addresses**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Contract-addresses)    
+ Here To Help  
