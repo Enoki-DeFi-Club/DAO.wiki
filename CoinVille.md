@@ -14,3 +14,6 @@
 >CoinVille, governed by its farmers, will collectively vote to accept or deny new investment opportunities. Each farm will also be required to keep their non-player-characters up-to-date with accurate information about the risks of their investments.
 ### Investor limits
 >CoinVille will allow you to deposit money based on your investment experience and a project’s respective risk. Earning badges, diversifying your crops and cultivating your plots will unlock access to uncharted lands.
+
+## We Couldn't Do This Without The Community
+> A Special thank you to and each and every artist, investor, projector, programming-ninja, community-member, anon, creative, and forager that made this dream a reality. We are proud to be here amongst such spectacular people. Truly, thank you. 
