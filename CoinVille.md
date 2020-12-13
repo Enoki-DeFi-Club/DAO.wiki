@@ -4,15 +4,15 @@
 
 
 ## We Couldn't Do This Alone
-> The Enoki DeFi Club is teaming up with **Itchiro Games** to release finance’s **first** pocket MMPORG, coming late December to Android & > Apple devices. A TBA bank partner, providing instant deposits and withdrawals, paired with DeFi’s money legos, will make for endlessly expanding universe that gently guides you through planting, watering and harvesting your first yields.
+> The Enoki DeFi Club is teaming up with **Itchiro Games** to release finance’s **first** pocket MMPORG, coming late December to Android & Apple devices. A TBA bank partner, providing instant deposits and withdrawals, paired with DeFi’s money legos, will make for endlessly expanding universe that gently guides you through planting, watering and harvesting your first yields.
 
 ## Risk Mitigation
 > Decentralized finance has given hundreds of thousands of people the opportunity to **do what they’d like** with their capital.
 
 >The absence of gatekeepers isn’t all sunshine and liberation however; in fact, malicious actors scam naive investors **daily**. What’s more is that they’ll never have to face a court of any kind. The advice “DYOR” (Do Your Own Research) should be pinned on every new investor’s forehead.
-### Credibility baseline
+### Credibility Baseline
 >CoinVille, governed by its farmers, will collectively vote to accept or deny new investment opportunities. Each farm will also be required to keep their non-player-characters up-to-date with accurate information about the risks of their investments.
-### Investor limits
+### Investor Limits
 >CoinVille will allow you to deposit money based on your investment experience and a project’s respective risk. Earning badges, diversifying your crops and cultivating your plots will unlock access to uncharted lands.
 
 ## We Couldn't Do This Without The Community
