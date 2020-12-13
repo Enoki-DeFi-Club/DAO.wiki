@@ -1,4 +1,4 @@
-Read more and join the #coinville channel on our Discord
+Check Us Out
 
 
 **Discord**: https://discord.com/invite/FC8J35T.  
