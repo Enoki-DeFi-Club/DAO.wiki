@@ -1,3 +1,3 @@
 ## Farmers, The World Needs Your Help
 
-The Enoki DeFi Club is teaming up with **Itchiro Games** to release finance’s **first** pocket MMPORG, coming late December to Android & Apple devices. A TBA bank partner, providing instant deposits and withdrawals, paired with DeFi’s money legos, will make for endlessly expanding universe that gently guides you through planting, watering and harvesting your first yields.
+     The Enoki DeFi Club is teaming up with **Itchiro Games** to release finance’s **first** pocket MMPORG, coming late December to Android & Apple devices. A TBA bank partner, providing instant deposits and withdrawals, paired with DeFi’s money legos, will make for endlessly expanding universe that gently guides you through planting, watering and harvesting your first yields.
