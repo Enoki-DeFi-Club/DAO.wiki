@@ -1,5 +1,4 @@
-
-<a href="url"><img src="https://miro.medium.com/max/1200/1*Z79SH1hoVDdWHUSN3imBgg.png" align="right" height="400" width="850" ></a>
+<a href="url"><img src="https://miro.medium.com/max/1200/1*Z79SH1hoVDdWHUSN3imBgg.png" align="center" height="400" width="2000" ></a>
 ## Farmers, The World Needs Your Help
 > The city life has pushed you to the edge — The mundaneness of it all... where is your sense of importance, of deliverance, of reason? Where do you begin and where does the invisible hand begin? Welcome to a fresh start all your own. Welcome to CoinVille. The beginning of the end of financial dependency. Start by planting some DAI peach pits in StableCoin Valley and learn all about decentralized lending pools. When you’re ready, head on over to the Badger Bungalow to put your wBTC cucumber seeds to work; in CoinVille, you sow the seeds of your own destiny.
 
