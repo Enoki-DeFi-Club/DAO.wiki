@@ -1,4 +1,4 @@
-
+![](https://miro.medium.com/fit/c/131/131/1*CltCl7AND1go96j8lx4naQ.png)
 # Welcome to the DAO wiki!
 
 - [**Mission**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Mission)  
