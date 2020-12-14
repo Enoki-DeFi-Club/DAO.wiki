@@ -20,6 +20,7 @@
 - [**QuickStart Guides**]().  
 
   - [**Proposals**]()
+    - Your guide to becoming a part of the team
 
 
 
