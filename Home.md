@@ -1,5 +1,5 @@
-
- ![](https://miro.medium.com/fit/c/131/131/1*CltCl7AND1go96j8lx4naQ.png)   
+<a href="url"><img src="https://miro.medium.com/max/1917/1*4R7bvcacjLN0QeNbV2NI_g.gif" align="center" height="300" width="1500" ></a>
+  
 # Welcome to the DAO wiki! 
 
 - [**Mission**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Mission)  
@@ -20,5 +20,3 @@
 
 
 
-
-![enoki](https://miro.medium.com/max/1917/1*4R7bvcacjLN0QeNbV2NI_g.gif)
