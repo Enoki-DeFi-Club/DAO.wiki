@@ -1,3 +1,4 @@
+
 # Welcome to the DAO wiki!
 
 - [**Mission**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Mission)  
@@ -15,3 +16,8 @@
  Your Adventure Awaits
 - [**Contract addresses**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Contract-addresses)    
  Here To Help  
+
+
+
+
+![enoki](https://miro.medium.com/max/1917/1*4R7bvcacjLN0QeNbV2NI_g.gif)
