@@ -17,6 +17,9 @@
  Your Adventure Awaits
 - [**Contract addresses**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Contract-addresses)    
  Here To Help  
+- [**QuickStart Guides**]().  
+
+  - [**Proposals**]()
 
 
 
