@@ -10,6 +10,7 @@
  Spores are deflationary in Mission 0. In order to mint all of the available mushrooms from    
  the different pools, around 12.2% the total supply will need to be burnt.
 
+<a href="url"><img src="https://enoki.finance/static/media/enoki.4159c221.png" align="left" height="150" width="150" ></a>
 ## The Enoki DeFi Club
 > ### Contract address: [0x887d542056795d1f3af83d77264a6fb2c36e4918](https://client.aragon.org/#/enoki/0x887d542056795d1f3af83d77264a6fb2c36e4918/)
  >The DeFi Club is an Aragon DAO that governs the Enoki system.
@@ -17,6 +18,7 @@
  - The **initial locked liquidity** is vested to the DAO **over the period of a year**. 
  - The **DAO** has minting rights of both **SPORE and ENOKI**.
 
+<a href="url"><img src="https://miro.medium.com/max/620/1*rPwbLDka06FpYPk4wPu-cA.png" align="left" height="150" width="150" ></a>
 ## The Chefs 
 >### Contract address: [0x4f8fDC5D03B21aE85c5E451efE454D6e550fF761](https://gnosis-safe.io/app/#/safes/0x4f8fDC5D03B21aE85c5E451efE454D6e550fF761/balances)
   > The dev team operate a multi-sig safe contract that they can make proposals to and from 
