@@ -5,7 +5,7 @@
 - [**Mission**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Mission)  
   Who Are We & What Are We Doing?   
      
-  - Mission 0 - [Liquidity Event](https://enoki.finance) / hatch  
+  - Mission 0 - [Liquidity Event](https://enoki.medium.com/brief-mission-0-e33629790a26) / hatch  
   - Mission 1 - [Spinoff projects](https://enoki.finance) w/ Curve Bonds
 - [**Getting involved**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Getting-Involved)  
  How Can You Help?
