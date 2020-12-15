@@ -1,5 +1,7 @@
 ## Enoki is slowly growing in the Forest..   
- 
+
+<a href="https://miro.medium.com/max/4000/0*bQkE3djSb5k9jDQR.png" align="center" height="300" width="1500" ></a> 
+
 ### Quick Recap
  - > Enoki is a yield farming protocol with farms and vaults but employs a unique,    
   deflationary social governance model. Visit enoki.finance to preview the UI.
