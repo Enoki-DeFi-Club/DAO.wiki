@@ -18,5 +18,4 @@
      - $ENOKI, the governance token, can **only be farmed**.
      - **No dev allocation**, no pre-mint or pre-sale.
      - Dev keys will be **burnt & liquidity locked**
-- > 
 
