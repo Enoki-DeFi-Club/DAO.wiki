@@ -7,6 +7,8 @@
      
   - Mission 0 - [Liquidity Event](https://enoki.medium.com/brief-mission-0-e33629790a26) / hatch  
   - Mission 1 - [Spinoff projects](https://enoki.finance) w/ Curve Bonds
+- [**Mushroom Farm Status**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Mushroom-Farm-Status)   
+ Check in On The Farm
 - [**Getting involved**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Getting-Involved)  
  How Can You Help?
 - [**Roadmap**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Roadmap)  
@@ -17,9 +19,9 @@
  Your Adventure Awaits
 - [**Contract addresses**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Contract-addresses)    
  Here To Help  
-- [**QuickStart Guides**]().  
+- [**QuickStart Guides**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Quick-Start:-Proposals).  
 
-  - [**Proposals**]()
+  - [**Proposals**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Quick-Start:-Proposals)
     - Your guide to becoming a part of the team
 
 - [**Suggestions**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Suggestions)    
