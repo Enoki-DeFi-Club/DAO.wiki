@@ -22,5 +22,7 @@
   - [**Proposals**]()
     - Your guide to becoming a part of the team
 
+- [**Suggestions**](https://github.com/Enoki-DeFi-Club/DAO/wiki/Getting-Involved)    
+   Help us, Help the Community 
 
 
