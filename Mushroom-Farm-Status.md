@@ -1,8 +1,7 @@
 
 ## Foraging:
 
-- QuickJump to [The Farm](https://enoki.finance)
-- Foragers may deposit tokens and earn mushrooms
+- Foragers may deposit tokens and earn mushrooms at [The Farm](https://enoki.finance)
 
 
 ### Open pools:
