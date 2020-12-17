@@ -3,7 +3,7 @@
 ### QuickStart Guide: 
 Greeting's developer friends!   
    
-At the time of this writing Enoki offers three primary domains for proposals:
+At the time of this writing Enoki offers three primary domains for [creating proposals](https://client.aragon.org/#/enoki/0x887d542056795d1f3af83d77264a6fb2c36e4918/):
 1. **Mint** $SPORE tokens   
 
 2. **Utilize** the DAO’s treasury to fund a project or pay a contributor  
