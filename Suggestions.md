@@ -8,4 +8,4 @@
 
  - Our Project Management team frequently checks these submissions and is constantly updating our list of bugs and issues through the data.
 
- - We look forward to hearing form you forager 
+ - We look forward to hearing from you forager 
