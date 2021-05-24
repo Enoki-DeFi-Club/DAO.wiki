@@ -1,4 +1,4 @@
-<a href="url"><img src="https://miro.medium.com/max/1917/1*4R7bvcacjLN0QeNbV2NI_g.gif" align="center" height="500" width="1500" ></a>
+<a href="url"><img src="https://miro.medium.com/max/1917/1*4R7bvcacjLN0QeNbV2NI_g.gif" align="center" height="550" width="1500" ></a>
   
 # Welcome to the DAO wiki! 
 
